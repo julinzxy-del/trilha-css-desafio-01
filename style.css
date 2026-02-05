@@ -1,0 +1,197 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Raleway', sans-serif;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+}
+
+/* ================= HEADER / BANNER ================= */
+
+header {
+  width: 100%;
+  min-height: 600px;
+  background:
+    linear-gradient(
+      rgba(3, 3, 24, 0.6),
+      rgba(49, 49, 108, 0.6)
+    ),
+    url("assents/banner.png");
+
+    /* 👆 COLOQUE A IMAGEM PNG DO BANNER AQUI */
+
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid #1472b7;
+  box-shadow: inset 0 10px 30px rgba(0, 0, 0, 0.5), inset 0 -10px 30px rgba(0, 0, 0, 0.5);
+  
+}
+
+.banner-content {
+  max-width: 800px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.logo img {
+  width: 260px;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+
+  background: linear-gradient(90deg, #33a8db, #1472b7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+header p {
+  margin: 20px 0 40px;
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+header button {
+  padding: 18px 40px;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #31a8dd;
+  background: transparent;
+  border: 2px solid #31a8dd;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+header button:hover {
+  background-color: #31a8dd;
+  color: #000;
+}
+
+
+
+#course-content {
+  width: 100%;
+  max-width: 800px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+#course-content h2 {
+  font-size: 2rem;
+  color: #33a8db;
+  margin-bottom: 24px;
+  letter-spacing: 2px;
+}
+
+#course-content p {
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.modules-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.module {
+  padding: 16px;
+  border: 1px solid #33a8db;
+  border-radius: 50px;
+  background-color: #252525;
+}
+
+.module span {
+  color: #33a8db;
+  font-weight: bold;
+}
+
+
+
+#transform-world {
+  height: 400px;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.9)
+    ),
+    url("assents/woman-code.png");
+    
+
+  background-size: cover;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  border-top: 1px solid #33a8db;
+  border-bottom: 1px solid #33a8db;
+}
+
+#transform-world p {
+  max-width: 300px;
+  margin-left: 80px;
+  font-size: 2.5rem;
+  font-weight: 900;
+  text-transform: lowercase;
+  text-shadow: 3px 2px #33a8db;
+}
+
+/* ================= SEÇÃO PROFESSIONAL ================= */
+
+#professional-challenges {
+  width: 100%;
+  max-width: 800px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+#professional-challenges h2 {
+  font-size: 2rem;
+  color: #33a8db;
+  margin-bottom: 24px;
+}
+
+#professional-challenges img {
+  width: 100%;
+  margin: 32px 0;
+  /* PNG transparente funciona normal */
+}
+
+#professional-challenges p {
+  line-height: 1.6;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+  padding: 60px 0;
+  text-align: center;
+  border-top: 1px solid #33a8db;
+  background: linear-gradient(
+    rgba(51, 168, 219, 0.1),
+    rgba(0, 0, 0, 0.9)
+  );
+}
+
+footer img {
+  width: 300px;
+  margin-bottom: 16px;
+  /* PNG do logo da DIO */
+}
+
+footer a {
+  color: #33a8db;
+  font-weight: bold;
+  text-decoration: none;
+}
