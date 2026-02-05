@@ -1,4 +1,4 @@
-/* RESET */
+
 * {
   margin: 0;
   padding: 0;
@@ -11,7 +11,7 @@ body {
   color: #fff;
 }
 
-/* ================= HEADER / BANNER ================= */
+
 
 header {
   width: 100%;
@@ -23,7 +23,7 @@ header {
     ),
     url("assents/banner.png");
 
-    /* 👆 COLOQUE A IMAGEM PNG DO BANNER AQUI */
+    
 
   background-size: cover;
   background-position: center;
@@ -147,7 +147,7 @@ header button:hover {
   text-shadow: 3px 2px #33a8db;
 }
 
-/* ================= SEÇÃO PROFESSIONAL ================= */
+
 
 #professional-challenges {
   width: 100%;
@@ -165,14 +165,14 @@ header button:hover {
 #professional-challenges img {
   width: 100%;
   margin: 32px 0;
-  /* PNG transparente funciona normal */
+  
 }
 
 #professional-challenges p {
   line-height: 1.6;
 }
 
-/* ================= FOOTER ================= */
+
 
 footer {
   padding: 60px 0;
@@ -187,7 +187,7 @@ footer {
 footer img {
   width: 300px;
   margin-bottom: 16px;
-  /* PNG do logo da DIO */
+
 }
 
 footer a {
@@ -195,3 +195,4 @@ footer a {
   font-weight: bold;
   text-decoration: none;
 }
+
